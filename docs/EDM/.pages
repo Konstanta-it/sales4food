@@ -3,5 +3,6 @@ collapse: false
 arrange:
     - Settings
     - KonturDiadoc  
-    - KonturEDI  
+    - KonturEDI
+    - SphereEDO  
     - KonturLogistics
