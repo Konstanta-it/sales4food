@@ -1,0 +1,9 @@
+title: Исходящие документы
+collapse: false
+arrange:
+    - ORDRSP.md
+    - DESADV.md
+    - Upd.md
+    - Ukd.md
+    - Marking.md
+    - Signing.md
